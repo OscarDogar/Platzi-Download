@@ -55,7 +55,7 @@ tzlocal==5.4.5
 uritools==7.0.1
 urllib3==2.8.0
 webencodings==0.6.1
-xhtml2pdf==0.2.28
+xhtml2pdf==0.2.29
 yarl==1.25.1
 yt-dlp==2026.10.26
 zopfli==0.4.3
