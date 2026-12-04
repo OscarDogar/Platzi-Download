@@ -60,14 +60,13 @@ You can download:
 # 📦 Requirements
 
 - Python **3.12+**
+- [uv](https://docs.astral.sh/uv/) for installing Python dependencies
 - Valid **Platzi session cookie**
 - Course URL access
 - [ffmpeg](https://www.ffmpeg.org/)
 - Chromium (Playwright fallback)
 
-```bash
-pip install -r requirements.txt
-```
+Run `uv sync` from the repository root to create the project environment and install the dependencies declared in `pyproject.toml`, using versions from `uv.lock`.
 
 ## ⚡ Quick Start
 
@@ -98,26 +97,19 @@ git clone https://github.com/OscarDogar/Platzi-Download.git
 cd Platzi-Download
 ```
 
-### 2. Create a virtual environment
+### 2. Install dependencies
 
 ```bash
-python3 -m venv .venv
-source .venv/bin/activate
+uv sync
 ```
 
-### 3. Install dependencies
+### 3. Install [FFmpeg](https://www.ffmpeg.org/)
+
+
+### 4. Run
 
 ```bash
-pip install -r requirements.txt
-```
-
-### 4. Install [FFmpeg](https://www.ffmpeg.org/)
-
-
-### 5. Run
-
-```bash
-python src/main.py
+uv run python src/main.py
 ```
 
 </details>
@@ -163,23 +155,16 @@ git clone https://github.com/OscarDogar/Platzi-Download.git
 cd Platzi-Download
 ```
 
-Create a virtual environment:
-
-```powershell
-py -3.12 -m venv .venv
-.venv\Scripts\activate
-```
-
 Install dependencies:
 
 ```powershell
-pip install -r requirements.txt
+uv sync
 ```
 
 Run:
 
 ```powershell
-python src/main.py
+uv run python src/main.py
 ```
 
 </details>

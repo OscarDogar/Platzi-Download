@@ -1,0 +1,60 @@
+[project]
+name = "platzi-download"
+version = "5.0.0"
+description = "Platzi course downloader"
+readme = "README.md"
+requires-python = ">=3.12"
+license = "GPL-3.0-only"
+license-files = ["LICENSE"]
+keywords = ["platzi", "course-downloader", "video-downloader"]
+
+classifiers = [
+    "Environment :: Console",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Programming Language :: Python :: 3.14",
+    "Topic :: Internet :: WWW/HTTP",
+    "Topic :: Multimedia :: Video",
+]
+
+authors = [
+    { name = "OscarDogar", email = "60854050+OscarDogar@users.noreply.github.com" }
+]
+
+dependencies = [
+    "aiohttp",
+    "arabic-reshaper",
+    "beautifulsoup4",
+    "curl-cffi",
+    "markdown>=3.11.4",
+    "markdownify",
+    "playwright",
+    "premailer",
+    "pyfiglet",
+    "pyhanko",
+    "pypdf",
+    "python-bidi",
+    "python-dotenv",
+    "reportlab",
+    "requests",
+    "rich",
+    "svglib",
+    "xhtml2pdf",
+    "yt-dlp",
+]
+
+[project.urls]
+Repository = "https://github.com/OscarDogar/Platzi-Download"
+Issues = "https://github.com/OscarDogar/Platzi-Download/issues"
+
+[tool.uv]
+package = false
+
+[tool.ruff]
+line-length = 88
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E4", "E7", "E9", "F"]
